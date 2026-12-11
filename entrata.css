@@ -1,1 +1,2 @@
 .pp-wrapper, .app-wrapper { padding: 0 !important; }
+body .header-not-fixed .header-container .template-header,body .header-fixed .header-container .template-header { padding: 0 !important; }
